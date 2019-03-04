@@ -1,13 +1,9 @@
 ### Types:
-1. Double-Hung
-2. Gliding
-3. Stationary
-4. Odd-Shaped
-   * Polygon
-   * Circular
-   * Arch
-   * Gothic
-   * Oval
-5. Bay/Bow
-   * Bay (odd number of sides)
-   * Bow (even number of sides)
+1. Regular
+1. Arch
+1. Polygon
+1. Gothic
+1. Ellipse
+1. Circular
+1. Bow
+1. Bay
